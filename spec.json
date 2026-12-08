@@ -1,0 +1,9 @@
+{
+  "repo": "dahahe1/celeste",
+  "tagPrefix": "s",
+  "sources": [ { "github": "web-ports/celeste", "ref": "4f043a5ce121b74dc54ce56d74f213a2eeea6b4e", "exclude": ["^index[.]html$"] } ],
+  "add": { "index.html": "index.html" },
+  "patch": { "index.html": [ ["<base href=\"https://cdn.jsdelivr.net/gh/web-ports/celeste@4f043a5ce121b74dc54ce56d74f213a2eeea6b4e/\">", ""] ] },
+  "pages": ["index.html"],
+  "home": ["^[^/]+[.](js|css)$", "^_framework/dotnet[^/]*[.]js$"]
+}
